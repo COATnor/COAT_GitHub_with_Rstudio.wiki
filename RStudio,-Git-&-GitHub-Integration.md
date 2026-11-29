@@ -1,6 +1,6 @@
 This guide shows how to use Git and GitHub from inside RStudio. You set up your credentials once per computer, then use the Git tab to commit, push and pull.
 
-See the guide for using Git from the terminal [here](Git-from-the-Terminal).
+See the guide for using Git from the terminal [here](Git-from-the-terminal).
 
 # Before you start
 

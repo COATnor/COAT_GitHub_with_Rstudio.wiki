@@ -1,6 +1,6 @@
 This guide shows how to use Git and GitHub from the terminal. It follows the same steps as the RStudio guide, with commands instead of buttons.
 
-See the guide for using Git in RStudio [here](https://github.com/COATnor/COAT_GitHub_with_Rstudio/wiki/RStudio,-Git-&-GitHub-Integration).
+See the guide for using Git in RStudio [here](RStudio,-Git-&-GitHub-Integration).
 
 # Git vs GitHub?
 
